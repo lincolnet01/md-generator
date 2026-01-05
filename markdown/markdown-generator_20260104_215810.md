@@ -1,0 +1,3 @@
+I'm ready to assist you. You haven't provided any information about the project yet. Please provide the necessary details, and I'll create a comprehensive project plan in the exact markdown structure you specified.
+
+Please go ahead and provide the project description, product requirements, technology stack, project structure, database schema design, user flow, and styling guidelines (if applicable). I'll fill in the details and provide a valid markdown document that can be used by an AI coding agent.

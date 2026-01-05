@@ -1,0 +1,9 @@
+{
+  "session_id": "2db92920-9d31-4a44-8fcf-26ea3f0cea2b",
+  "project_title": "AI Project Plan",
+  "initial_prompt": "I want to build markdown generation cli application to help with my vibecoding project. The app should let me describe the application I want to build and ask follow up question to help generate a complete markdown file.",
+  "start_time": "2026-01-04T21:27:30.347876+00:00",
+  "last_updated_time": "2026-01-04T21:27:30.347904+00:00",
+  "status": "IN_PROGRESS",
+  "conversation_turns": []
+}
